@@ -1,6 +1,6 @@
 ---
 name: sigmaos-emacs-3d-engineering-theme-directory-maintenance
-description: Maintain SigmaOS-emacs-3d-engineering-theme-directory (system): No GitHub description is set; component scope remains unclassified.
+description: "Maintain SigmaOS-emacs-3d-engineering-theme-directory (system): No GitHub description is set; component scope remains unclassified."
 ---
 
 # SigmaOS-emacs-3d-engineering-theme-directory Maintenance & Parity Skill
