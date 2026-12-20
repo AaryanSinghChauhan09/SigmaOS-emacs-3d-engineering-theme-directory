@@ -1,6 +1,6 @@
 # SigmaOS-emacs-3d-engineering-theme-directory
 
-No GitHub description is set; component scope remains unclassified.
+Emacs 3d engineering theme directory — theme/asset registry component for SigmaOS.
 
 ## Overview
 
